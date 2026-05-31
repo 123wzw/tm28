@@ -1,0 +1,6 @@
+pyspark==3.5.0
+shapely==2.0.2
+confluent-kafka==2.3.0
+psycopg2-binary==2.9.9
+sedona-python==1.5.1
+geotools-wrapper==1.5.1-28.2
